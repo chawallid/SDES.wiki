@@ -1,0 +1,1 @@
+![](https://homepage.smc.edu/morgan_david/vpn/website-perry-sdes/images/F3-1.gif)
